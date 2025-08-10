@@ -330,5 +330,4 @@ For technical support, ML improvements, or feature requests:
 
 ---
 
-**Built with ❤️ to democratize legal understanding through Machine Learning and AI technology.**#   A i - L a w - A d v i s o r  
- 
+**Built with ❤️ to democratize legal understanding through Machine Learning and AI technology.**#
